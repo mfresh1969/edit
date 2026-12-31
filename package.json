@@ -14,7 +14,8 @@
     "migrate:2x": "pagescms-collaborators migrate-2x",
     "migrate:remote": "pagescms migrate --remote",
     "deploy:dry-run": "wrangler deploy --dry-run",
-    "deploy": "wrangler deploy"
+    "deploy": "wrangler deploy",
+    "postinstall": "node scripts/fix-github-sign-in.mjs"
   },
   "dependencies": {
     "pagescms": "3.12.0",
