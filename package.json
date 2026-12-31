@@ -1,0 +1,37 @@
+{
+  "name": "client-portal",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "scripts": {
+    "dev": "pagescms dev",
+    "build": "pagescms build",
+    "preview": "pagescms preview",
+    "migrate": "pagescms migrate",
+    "setup:github-app": "pagescms-setup-github-app",
+    "migrate:2x": "pagescms-collaborators migrate-2x",
+    "migrate:remote": "pagescms migrate --remote",
+    "deploy:dry-run": "wrangler deploy --dry-run",
+    "deploy": "wrangler deploy"
+  },
+  "dependencies": {
+    "pagescms": "3.12.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "overrides": {
+    "@tiptap/extension-bubble-menu": "3.31.3",
+    "@tiptap/extension-floating-menu": "3.31.3"
+  },
+  "pnpm": {
+    "overrides": {
+      "@tiptap/extension-bubble-menu": "3.31.3",
+      "@tiptap/extension-floating-menu": "3.31.3"
+    }
+  },
+  "devDependencies": {
+    "wrangler": "4.162.0"
+  }
+}

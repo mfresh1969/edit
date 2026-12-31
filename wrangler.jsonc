@@ -1,0 +1,25 @@
+{
+  "name": "client-portal",
+  "main": "pagescms/server-entry",
+  "compatibility_date": "2026-08-20",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "d1_databases": [
+    {
+      "binding": "DATABASE",
+      "database_name": "client-portal",
+      "database_id": "3276f671-b88d-4b43-a2bf-4a79603e6af2",
+      "migrations_dir": "node_modules/pagescms/drizzle",
+      "migrations_table": "__pagescms_core_d1_migrations"
+    }
+  ],
+  "workers_dev": false,
+  "preview_urls": false,
+  "vars": {
+    "BETTER_AUTH_URL": "https://edit.mediafreshdev.co.uk"
+  },
+  "observability": {
+    "enabled": true
+  }
+}
